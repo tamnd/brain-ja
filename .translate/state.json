@@ -3,7 +3,7 @@
   "lang": "ja",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/ja/repo",
-  "last_run": "2026-12-01T04:55:15.671276Z",
+  "last_run": "2026-12-01T05:20:08.870052Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -242494,6 +242494,86 @@
       "source_hash": "sha256:cd8db1fb096d2ce13ddd669cb4c1340dfcd64ccb7151218fe434913d62d1e1e6",
       "translated_at": "2026-12-01T04:55:15.671245Z",
       "dest_path": "content/practice/kvant/physics/1975/318.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/1975/319.md": {
+      "source_hash": "sha256:23b23a57bcc28be6d678d9b025f814fac7ecab082ec8a139a3d7486415fb27e1",
+      "translated_at": "2026-12-01T05:13:45.201733Z",
+      "dest_path": "content/practice/kvant/physics/1975/319.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/1975/324.md": {
+      "source_hash": "sha256:f60ae999c009dcb65bb4f0d4de61527c9b4c38385d159b25d63a498ad02a563a",
+      "translated_at": "2026-12-01T05:14:26.553715Z",
+      "dest_path": "content/practice/kvant/physics/1975/324.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/1977/471.md": {
+      "source_hash": "sha256:7a4bbe5f6cc3e40b606013b8694faa791c3515b97dcbbde0f7298fab54135621",
+      "translated_at": "2026-12-01T05:15:31.967526Z",
+      "dest_path": "content/practice/kvant/physics/1977/471.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/198.md": {
+      "source_hash": "sha256:003967ce0c361ef13c62e988aaed76f7a011045c71cc4f7d502d1adbba92f9a0",
+      "translated_at": "2026-12-01T05:16:21.894759Z",
+      "dest_path": "content/practice/kvant/physics/198.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/199.md": {
+      "source_hash": "sha256:62d74e7284427cae493836428719d9731fd0aea5333f25de5ddcb6d6a44af10f",
+      "translated_at": "2026-12-01T05:16:53.247032Z",
+      "dest_path": "content/practice/kvant/physics/199.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/2.md": {
+      "source_hash": "sha256:1543d43fafbcaf76dd91289808290a21353de3a50df27aaba7be7075efc8c039",
+      "translated_at": "2026-12-01T05:17:29.569307Z",
+      "dest_path": "content/practice/kvant/physics/2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/20.md": {
+      "source_hash": "sha256:6c06f2fa6cf53f12851a4a73d828a8ed599afcf2c6ea0815921a8a8f1a7aeac1",
+      "translated_at": "2026-12-01T05:18:37.887882Z",
+      "dest_path": "content/practice/kvant/physics/20.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/201.md": {
+      "source_hash": "sha256:4b24f38bbf7f380d509d4ab9d5317e48b55864be1af25ce2704dd42b220923f0",
+      "translated_at": "2026-12-01T05:18:41.284634Z",
+      "dest_path": "content/practice/kvant/physics/201.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/21.md": {
+      "source_hash": "sha256:d9af7caddb10c7577e424827c9dce47283ecb0e9fd02fa8a2225f155dc9d8176",
+      "translated_at": "2026-12-01T05:19:35.814980Z",
+      "dest_path": "content/practice/kvant/physics/21.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/22.md": {
+      "source_hash": "sha256:91213c7f3655788bd0599eb54e4bff68dfc4c71948aa5406bc8d7cb394254bd6",
+      "translated_at": "2026-12-01T05:20:08.870019Z",
+      "dest_path": "content/practice/kvant/physics/22.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
