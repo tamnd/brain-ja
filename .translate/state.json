@@ -3,7 +3,7 @@
   "lang": "ja",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/ja/repo",
-  "last_run": "2026-12-01T07:01:42.696831Z",
+  "last_run": "2026-12-01T07:24:48.402729Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -242814,6 +242814,86 @@
       "source_hash": "sha256:28801b68aad2d4f195d17236e3b10a03782b49f48d9ae615a58049c080f8d368",
       "translated_at": "2026-12-01T07:01:42.696805Z",
       "dest_path": "content/practice/kvant/physics/480.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/49.md": {
+      "source_hash": "sha256:77a14ff2916cb70cb99f944b814bf04b1f98fc8452e50644fc726dc5e55a990b",
+      "translated_at": "2026-12-01T07:19:11.305445Z",
+      "dest_path": "content/practice/kvant/physics/49.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/5.md": {
+      "source_hash": "sha256:a7226908ce6cef7f2857af8cfadbc8ad4945264f5267e5328b786489add60c84",
+      "translated_at": "2026-12-01T07:19:18.791708Z",
+      "dest_path": "content/practice/kvant/physics/5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/51.md": {
+      "source_hash": "sha256:932ee6a6064a15b99cfe51b8796a707f3d99fe62264c043b60f8de69e491b7f4",
+      "translated_at": "2026-12-01T07:19:53.911751Z",
+      "dest_path": "content/practice/kvant/physics/51.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/54.md": {
+      "source_hash": "sha256:509590721083a4dcc67ba9d7d7acba9c12737c495d4519454dbc4c26c0cbf5a4",
+      "translated_at": "2026-12-01T07:20:12.346286Z",
+      "dest_path": "content/practice/kvant/physics/54.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/553.md": {
+      "source_hash": "sha256:13ebbd7adfd69d60467063b9617c5d51f8828bb02453e01d173e8a9dfe64fbb7",
+      "translated_at": "2026-12-01T07:21:14.236386Z",
+      "dest_path": "content/practice/kvant/physics/553.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/555.md": {
+      "source_hash": "sha256:ca3cd34f17cb6e140c9ca8f678b82ecb861f383300c404ba2d447822ca437dd3",
+      "translated_at": "2026-12-01T07:22:02.846100Z",
+      "dest_path": "content/practice/kvant/physics/555.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/557.md": {
+      "source_hash": "sha256:77e50b154907eea9259a5462a5bc2ab7238c3caf1354578322e5acc16756cbbd",
+      "translated_at": "2026-12-01T07:22:08.655568Z",
+      "dest_path": "content/practice/kvant/physics/557.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/558.md": {
+      "source_hash": "sha256:820e0355862661f225c6c6b671c38fecbc4d55757a275d532ad299828128d899",
+      "translated_at": "2026-12-01T07:23:05.849629Z",
+      "dest_path": "content/practice/kvant/physics/558.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/559.md": {
+      "source_hash": "sha256:99c58860ed01545c75a2fef1649c7e8155ef2ddf53f5878c3c3d59f9e68c557c",
+      "translated_at": "2026-12-01T07:23:41.246812Z",
+      "dest_path": "content/practice/kvant/physics/559.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/566.md": {
+      "source_hash": "sha256:695b8a78a78d192196ecb87a5b9882029e690556be2a0a1d8751a1bd710c164e",
+      "translated_at": "2026-12-01T07:24:48.402699Z",
+      "dest_path": "content/practice/kvant/physics/566.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
