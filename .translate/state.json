@@ -3,7 +3,7 @@
   "lang": "ja",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/ja/repo",
-  "last_run": "2026-12-19T19:34:40.010841Z",
+  "last_run": "2026-12-19T20:07:30.041420Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -299886,6 +299886,86 @@
       "source_hash": "sha256:0f97df1e9ef70ce9442728a1297381a2131dad510c34b91c2f1dfbec116378b6",
       "translated_at": "2026-12-19T19:34:40.010814Z",
       "dest_path": "content/practice/maths/shortlist/1974/4.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1974/5.md": {
+      "source_hash": "sha256:acd86b4bdf35243b24db5585ee03f4d456b2a1097a5b52797bc6c7c41c6166df",
+      "translated_at": "2026-12-19T20:06:56.602933Z",
+      "dest_path": "content/practice/maths/shortlist/1974/5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1974/6.md": {
+      "source_hash": "sha256:49366df29e0f2440ba16134512020d6bb1445f21eb95fdcdd3694994c35bed03",
+      "translated_at": "2026-12-19T20:07:00.447501Z",
+      "dest_path": "content/practice/maths/shortlist/1974/6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1974/7.md": {
+      "source_hash": "sha256:1b54a1fbc904fcc8db3e59cf75cd69b9e4195b22aa3ef79e098bb4978cd705bd",
+      "translated_at": "2026-12-19T20:07:03.784491Z",
+      "dest_path": "content/practice/maths/shortlist/1974/7.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1974/8.md": {
+      "source_hash": "sha256:6569981e4d947f5656e84f9acde942a72789e623063e36c6e231d74140976f06",
+      "translated_at": "2026-12-19T20:07:07.613709Z",
+      "dest_path": "content/practice/maths/shortlist/1974/8.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1974/9.md": {
+      "source_hash": "sha256:3332dd596de72c5dea185f146075977a3c71f0c2d501cea0af5faaf301df37c7",
+      "translated_at": "2026-12-19T20:07:10.985551Z",
+      "dest_path": "content/practice/maths/shortlist/1974/9.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1975/1.md": {
+      "source_hash": "sha256:44996ad7a00f7bb9995cf49d8f94df886774bebd90ef42a6a09a7a0b4b100a9d",
+      "translated_at": "2026-12-19T20:07:14.962718Z",
+      "dest_path": "content/practice/maths/shortlist/1975/1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1975/10.md": {
+      "source_hash": "sha256:13e5b97bc8a24cdfa2615cbcc2e76e47c317cd76f6a6ebfa7539e2035535b7de",
+      "translated_at": "2026-12-19T20:07:18.290846Z",
+      "dest_path": "content/practice/maths/shortlist/1975/10.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1975/11.md": {
+      "source_hash": "sha256:3b50bd797840d06aa9a8b2b9192bc1b48e9ceeb642d17213d4572cc55c2e8ddb",
+      "translated_at": "2026-12-19T20:07:22.005962Z",
+      "dest_path": "content/practice/maths/shortlist/1975/11.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1975/12.md": {
+      "source_hash": "sha256:610940daa433f064dcfb3f2cbd11d509b45f302fc86c8acbf6a2b2d8a6d69b11",
+      "translated_at": "2026-12-19T20:07:25.789497Z",
+      "dest_path": "content/practice/maths/shortlist/1975/12.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1975/13.md": {
+      "source_hash": "sha256:e52d80dea42c5082a2211a48756b210444d460d96581cca83e391a36d276e436",
+      "translated_at": "2026-12-19T20:07:30.041392Z",
+      "dest_path": "content/practice/maths/shortlist/1975/13.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
