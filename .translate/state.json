@@ -3,7 +3,7 @@
   "lang": "ja",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/ja/repo",
-  "last_run": "2026-12-20T21:34:57.291761Z",
+  "last_run": "2026-12-20T22:09:40.948516Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -304046,6 +304046,86 @@
       "source_hash": "sha256:2bd92c2223d5fa8ca89a2a744ebff16f8853762bfbadde388e902153b245ba8e",
       "translated_at": "2026-12-20T21:34:57.291732Z",
       "dest_path": "content/practice/maths/shortlist/1998/11.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1998/12.md": {
+      "source_hash": "sha256:8f01b8d88c5d37e852753c19b43b0b532461423f5053449d216187ab19b0fcee",
+      "translated_at": "2026-12-20T22:09:04.964365Z",
+      "dest_path": "content/practice/maths/shortlist/1998/12.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1998/13.md": {
+      "source_hash": "sha256:d97d26213b900d8d6bf5022c0b6b59bc3444ad8755e9733915e2cc0bbc7dfee6",
+      "translated_at": "2026-12-20T22:09:08.594602Z",
+      "dest_path": "content/practice/maths/shortlist/1998/13.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1998/14.md": {
+      "source_hash": "sha256:b377853229890fc9b0ce690b55dc1aac971c814f75c127c0446d103c89440304",
+      "translated_at": "2026-12-20T22:09:12.604663Z",
+      "dest_path": "content/practice/maths/shortlist/1998/14.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1998/15.md": {
+      "source_hash": "sha256:b0a2de242e2f36f82a959e2f786a1d7d233ecdadc8c50ea769ae625b69d63c35",
+      "translated_at": "2026-12-20T22:09:16.883913Z",
+      "dest_path": "content/practice/maths/shortlist/1998/15.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1998/16.md": {
+      "source_hash": "sha256:323b12cc04a443d79ee235580d8ca469fddf6093cb00941afbf780a367515c49",
+      "translated_at": "2026-12-20T22:09:20.902611Z",
+      "dest_path": "content/practice/maths/shortlist/1998/16.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1998/17.md": {
+      "source_hash": "sha256:753b1c9bb2c123ba24975a24354604d306a6358472c1743acd9555aaa88d7e21",
+      "translated_at": "2026-12-20T22:09:25.052865Z",
+      "dest_path": "content/practice/maths/shortlist/1998/17.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1998/18.md": {
+      "source_hash": "sha256:439ed37340b43d746533358ebaa094366f00f3bc7991c50501a134e160174f4b",
+      "translated_at": "2026-12-20T22:09:28.712694Z",
+      "dest_path": "content/practice/maths/shortlist/1998/18.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1998/19.md": {
+      "source_hash": "sha256:16ed849cdb8502e585ddcb1143afab18f0b54ce1d8f0d7477fe1a99a0f245cd7",
+      "translated_at": "2026-12-20T22:09:32.900882Z",
+      "dest_path": "content/practice/maths/shortlist/1998/19.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1998/2.md": {
+      "source_hash": "sha256:f6acfdc84dc5fd9502578661d5e434f38fcbc78c2f820215ef06536dffb8d1fc",
+      "translated_at": "2026-12-20T22:09:36.679014Z",
+      "dest_path": "content/practice/maths/shortlist/1998/2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1998/20.md": {
+      "source_hash": "sha256:7df4481c4fd2d15a5e98b0e758550af023d7f88849b4efb70ff56a5da11cd84e",
+      "translated_at": "2026-12-20T22:09:40.948485Z",
+      "dest_path": "content/practice/maths/shortlist/1998/20.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
