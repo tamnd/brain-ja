@@ -3,7 +3,7 @@
   "lang": "ja",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/ja/repo",
-  "last_run": "2026-12-20T07:34:53.392182Z",
+  "last_run": "2026-12-20T08:09:24.603424Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -301806,6 +301806,86 @@
       "source_hash": "sha256:f671197f647a2cddc554c1f9bb48e253de97087a4f5098578c4063c8eff62b52",
       "translated_at": "2026-12-20T07:34:53.392152Z",
       "dest_path": "content/practice/maths/shortlist/1987/8.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1987/9.md": {
+      "source_hash": "sha256:e1ea55007f9c213189eaab7cc6a3e896a97dbf25b749081e6ba7c4725f48837f",
+      "translated_at": "2026-12-20T08:08:51.722366Z",
+      "dest_path": "content/practice/maths/shortlist/1987/9.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1988/1.md": {
+      "source_hash": "sha256:01735e38b1ce9cd2a810b08b13b93a45510ce56f55cf2e6143aac6236e56cba3",
+      "translated_at": "2026-12-20T08:08:55.202139Z",
+      "dest_path": "content/practice/maths/shortlist/1988/1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1988/10.md": {
+      "source_hash": "sha256:bc1b9b1b1a923e3aecc33c7da059ea47abe6b15085b3cc30d77f062a10446a0f",
+      "translated_at": "2026-12-20T08:08:58.845272Z",
+      "dest_path": "content/practice/maths/shortlist/1988/10.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1988/11.md": {
+      "source_hash": "sha256:79cfd34a1313b00572a497f8e1afa58db87787e09a13a0f43fa4e5d991f490f4",
+      "translated_at": "2026-12-20T08:09:02.750382Z",
+      "dest_path": "content/practice/maths/shortlist/1988/11.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1988/12.md": {
+      "source_hash": "sha256:ba0bf37d5cb7cf9a6a8f61f2f99792bb9997d2e33c98cfcdf35a5bc582187e9b",
+      "translated_at": "2026-12-20T08:09:06.786550Z",
+      "dest_path": "content/practice/maths/shortlist/1988/12.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1988/13.md": {
+      "source_hash": "sha256:c0b2c9bd61b7e4cb828943126b448c616b5a565d826a591b7c1cd5916225c072",
+      "translated_at": "2026-12-20T08:09:10.215358Z",
+      "dest_path": "content/practice/maths/shortlist/1988/13.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1988/14.md": {
+      "source_hash": "sha256:b35fa284ae07f8d6371440b682ed9cd1223c25bfa10d69cd964187fd62744499",
+      "translated_at": "2026-12-20T08:09:14.464066Z",
+      "dest_path": "content/practice/maths/shortlist/1988/14.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1988/15.md": {
+      "source_hash": "sha256:d96228aefd2d5524af9216ece896a6200e702ac70a9db5ea832e9192639fc240",
+      "translated_at": "2026-12-20T08:09:17.532089Z",
+      "dest_path": "content/practice/maths/shortlist/1988/15.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1988/16.md": {
+      "source_hash": "sha256:e0924748f89048d0832a0f76f844889442c6f1d542120da5033d6d449af13071",
+      "translated_at": "2026-12-20T08:09:20.761125Z",
+      "dest_path": "content/practice/maths/shortlist/1988/16.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1988/17.md": {
+      "source_hash": "sha256:077f886c531c2e21b1221ce81c8cac9d67a25a49ae56f406bdcbfd11eb9eb39f",
+      "translated_at": "2026-12-20T08:09:24.603396Z",
+      "dest_path": "content/practice/maths/shortlist/1988/17.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
