@@ -3,7 +3,7 @@
   "lang": "ja",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/ja/repo",
-  "last_run": "2026-12-21T08:20:46.710993Z",
+  "last_run": "2026-12-21T08:42:58.461979Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -305566,6 +305566,14 @@
       "source_hash": "sha256:c8f2d43389ac32e7f5c2534f0aa7571f22194f825a92c50cb4c464e1606d6ebe",
       "translated_at": "2026-12-21T08:20:46.710961Z",
       "dest_path": "content/practice/maths/shortlist/2004/N6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/2004/N7.md": {
+      "source_hash": "sha256:6f35c0e422ab59d44be0ce62271594f60b548697d6684348439796664838cf6f",
+      "translated_at": "2026-12-21T08:42:58.461954Z",
+      "dest_path": "content/practice/maths/shortlist/2004/N7.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
